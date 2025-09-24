@@ -1,0 +1,15 @@
+.{
+    .name = .c_add_one,
+    .version = "0.0.0",
+    .fingerprint = 0xcbb4d3222d5cf33b, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.15.1",
+    .dependencies = .{
+        .zig_add_one = .{
+            .path = "zig_add_one",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+    },
+}
